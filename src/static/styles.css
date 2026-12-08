@@ -142,3 +142,31 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+
+.participants {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.participants ul {
+  margin: 6px 0 0 18px;
+}
+
+.participants li {
+  margin-bottom: 4px;
+  color: #333;
+}
+
+
+
+
+
+
+
+
+
+
+
+
